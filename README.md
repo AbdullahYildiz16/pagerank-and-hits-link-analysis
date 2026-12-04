@@ -1,1 +1,1 @@
-# pagerank-and-hits-link-analysis
+# PageRank & HITS Algoritmaları Projem (Abdullah Yıldız - İstinye Üniversitesi)
