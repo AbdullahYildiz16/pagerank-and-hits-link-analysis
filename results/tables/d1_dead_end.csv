@@ -1,0 +1,7 @@
+grafik,mod,iterasyon,yakinsadi,toplam_kutle,r_y,r_a,r_m,r_A,r_B,r_C,r_D,r_E,r_F,r_G,r_H
+Dead End (m çıkışsız),naive,79,True,4.17881e-08,2.08941e-08,1.29132e-08,7.98082e-09,,,,,,,,
+Dead End (m çıkışsız),teleport,45,True,0.411331,0.180666,0.126783,0.103883,,,,,,,,
+Dead End (m çıkışsız),google,16,True,1,0.439222,0.308226,0.252552,,,,,,,,
+Küçük web (dead end + spider trap),naive,1000,False,0.5625,,,,2.4957e-120,1.64042e-120,2.71866e-120,1.07824e-120,2.4957e-120,0.265625,1.64042e-120,0.296875
+Küçük web (dead end + spider trap),teleport,97,True,0.743787,,,,0.0622683,0.045214,0.06443,0.037966,0.0622683,0.220366,0.045214,0.206061
+Küçük web (dead end + spider trap),google,96,True,1,,,,0.0837178,0.0607889,0.0866242,0.0510441,0.0837178,0.296275,0.0607889,0.277043

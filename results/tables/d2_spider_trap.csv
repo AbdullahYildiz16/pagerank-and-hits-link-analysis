@@ -1,0 +1,7 @@
+grafik,mod,iterasyon,yakinsadi,toplam_kutle,tuzak_payi,r_y,r_a,r_m,r_A,r_B,r_C,r_D,r_E,r_F,r_G,r_H
+Spider Trap (m -> m),naive,82,True,1,1,1.10636e-08,6.83767e-09,1,,,,,,,,
+Spider Trap (m -> m),teleport,46,True,1,0.692551,0.180666,0.126783,0.692551,,,,,,,,
+Spider Trap (m -> m),google,46,True,1,0.692551,0.180666,0.126783,0.692551,,,,,,,,
+Küçük web (dead end + spider trap),naive,1000,False,0.5625,1,,,,2.4957e-120,1.64042e-120,2.71866e-120,1.07824e-120,2.4957e-120,0.265625,1.64042e-120,0.296875
+Küçük web (dead end + spider trap),teleport,97,True,0.743787,0.573318,,,,0.0622683,0.045214,0.06443,0.037966,0.0622683,0.220366,0.045214,0.206061
+Küçük web (dead end + spider trap),google,96,True,1,0.573318,,,,0.0837178,0.0607889,0.0866242,0.0510441,0.0837178,0.296275,0.0607889,0.277043
