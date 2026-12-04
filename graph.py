@@ -39,10 +39,11 @@ class WebGraph:
     def from_edges(cls, edges, labels=None):
         edges = list(edges)
         if labels is None:
-            labels = []
+            labels, seen = [], set()
             for u, v in edges:
                 for node in (str(u), str(v)):
-                    if node not in labels:
+                    if node not in seen:
+                        seen.add(node)
                         labels.append(node)
         labels = [str(x) for x in labels]
         if not labels:

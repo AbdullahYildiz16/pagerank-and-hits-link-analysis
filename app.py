@@ -56,9 +56,12 @@ except GraphError as exc:
     st.stop()
 
 st.sidebar.header("Parametreler")
-alpha = st.sidebar.slider("Sönümleme faktörü α", 0.0, 1.0, 0.85, step=0.01)
-tol = st.sidebar.select_slider("Tolerans", options=[1e-4, 1e-6, 1e-8, 1e-10], value=1e-8, format_func=lambda x: f"{x:g}")
-max_iter = st.sidebar.number_input("Maksimum iterasyon", min_value=10, max_value=20000, value=1000, step=100)
+alpha = st.sidebar.slider("Sönümleme faktörü α", 0.0, 1.0, 0.85, step=0.01,
+                          help="Linki takip etme olasılığı, 1 − α teleport olasılığı")
+tol = st.sidebar.select_slider("Tolerans", options=[1e-4, 1e-6, 1e-8, 1e-10], value=1e-8,
+                               format_func=lambda x: f"{x:g}", help="İki iterasyon arasındaki L1 farkı bu değerin altına inince durulur")
+max_iter = st.sidebar.number_input("Maksimum iterasyon", min_value=10, max_value=20000, value=1000, step=100,
+                                   help="Yakınsamazsa en fazla bu kadar iterasyon yapılır")
 
 dead = graph.dead_ends()
 traps = graph.spider_traps()
